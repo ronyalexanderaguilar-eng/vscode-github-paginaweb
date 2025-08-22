@@ -1,0 +1,672 @@
+[<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>VSCode + GitHub</title>
+  <meta name="description" content="Página informativa sobre la integración de Visual Studio Code y GitHub, incluyendo ventajas, desventajas y preguntas frecuentes.">
+  <meta name="keywords" content="VSCode, GitHub, integración, desarrollo, GitHub Pages">
+
+  
+  <link href="assets/img/logo.png" rel="icon"> 
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">VSCode + GitHub</h1>
+      </a>
+          <!--   // menu de navegación -->
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#INICIO" class="active">Inicio</a></li>
+          <li><a href="#Introduccion">Introducción</a></li>
+          <li><a href="#Ventajas">Ventajas</a></li>
+          <li><a href="#Desventajas">Desventajas</a></li>
+          <li><a href="#Preguntasfrecuentes">Preguntas Frecuentes</a></li>
+          <li><a href="#Integrantes">Integrantes</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Sección Inicio -->
+    <section id="INICIO" class="hero section">
+      <div class="container">
+        <div class="hero-wrapper">
+
+          <div class="hero-main-content text-center">
+            <h1 class="hero-title" data-aos="zoom-in" data-aos-delay="200">
+              ¡Bienvenidos a nuestra página web!<br>
+              <span class="typed" data-typed-items="Verás lo importante de VSCode y GitHub, ¡Aprenderás lo necesario!, ¡No te aburrirás!"></span>
+            </h1>
+
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+              <a href="#Introduccion" class="action-btn primary">
+                <span>¡Descubre más!</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="https://youtu.be/yJIszNXLZRk?si=f1O0oTfTDYvZeB54" class="action-btn secondary glightbox">
+                <i class="bi bi-play-circle"></i>
+                <span>¡Aprende a subir tus proyectos!</span>
+              </a>
+            </div>
+
+            <div class="hero-image-showcase" data-aos="fade-up" data-aos-delay="500">
+              <div class="image-wrapper">
+                <img src="assets/img/INICIO/ghvscode.webp" class="img-fluid" alt="VSCode y GitHub">
+                <div class="floating-card card-1" data-aos="fade-right" data-aos-delay="600">
+                  <div class="card-content">
+                    <div class="card-icon">
+                      <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <div class="card-info">
+                      <h4><span data-purecounter-start="0" data-purecounter-end="98" class="purecounter"></span>%</h4>
+                      <p>Éxito de VSCode</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="floating-card card-2" data-aos="fade-left" data-aos-delay="700">
+                  <div class="card-content">
+                    <div class="card-icon">
+                      <i class="bi bi-people"></i>
+                    </div>
+                    <div class="card-info">
+                      <h4><span data-purecounter-start="0" data-purecounter-end="420" class="purecounter"></span>M+</h4>
+                      <p>Repositorios en GitHub</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Introducción (Corregido ID sin acento para compatibilidad) -->
+    <section id="Introduccion" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center justify-content-between g-lg-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="image-wrapper">
+              <img src="assets/img/INICIO/repositorio.webp" class="img-fluid rounded" alt="Repositorio en GitHub">
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="content">
+              <h2 class="mb-4">Introducción</h2>
+              <h5 class="mb-4">Un poco de lo que son ambas cosas</h5>
+
+              <p>Visual Studio Code (VSCode) es un editor de código ligero, potente y personalizable que soporta múltiples lenguajes de programación, facilitando la escritura, depuración y organización del código. GitHub es una plataforma que permite gestionar el control de versiones con Git, promoviendo la colaboración y el seguimiento de cambios en proyectos de software. La integración de VSCode con GitHub, junto con GitHub Pages —un servicio gratuito para alojar sitios web estáticos—, ofrece un flujo de trabajo completo y eficiente para desarrollar, controlar versiones y publicar proyectos web de manera sencilla.</p>
+
+              <div class="features-list mt-5" data-aos="fade-up" data-aos-delay="400">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-award"></i>
+                      <h5>Potente y Versátil</h5>
+                      <p>Es ligero, se puede personalizar a tu gusto y funciona con muchos lenguajes de programación, haciendo que escribir, depurar y organizar código sea mucho más fácil.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-lightbulb"></i>
+                      <h5>Esencial</h5>
+                      <p>Te permite usar Git para manejar proyectos, trabajar en equipo y seguirle la pista a cada cambio en el código sin complicaciones.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-people"></i>
+                      <h5>Integración Eficiente</h5>
+                      <p>Juntar estas dos herramientas te da un flujo de trabajo súper completo y sencillo para desarrollar proyectos y controlar sus versiones sin esfuerzo.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <i class="bi bi-graph-up-arrow"></i>
+                      <h5>Alojamiento Gratuito</h5>
+                      <p>Te deja publicar tus proyectos web rápido, gratis y sin necesidad de buscar otro servicio, complementando perfecto el desarrollo.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+     <!-- Sección Call To Action -->
+    <section id="call-to-action" class="call-to-action section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="advertise-1 d-flex flex-column flex-lg-row gap-4 align-items-center position-relative">
+
+          <div class="content-left flex-grow-1" data-aos="fade-right" data-aos-delay="200">
+            <span class="badge text-uppercase mb-2">Informacion!</span>
+            <h2>¿Que es un repositorio?</h2>
+            <p class="my-4">Un repositorio en GitHub es un espacio de almacenamiento donde se guardan y gestionan todos los archivos y el historial de cambios de un proyecto de software. En esencia, actúa como un contenedor para el código fuente, documentación, y cualquier otro archivo relacionado con el proyecto. Los repositorios permiten trabajar de manera colaborativa, efectuando cambios y actualizaciones en el código, y registrando cada modificación a través de commits.</p>
+
+            <div class="features d-flex flex-wrap gap-3 mb-4">
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Almacenamiento de proyectos</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Documentación</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Integración</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-right position-relative" data-aos="fade-left" data-aos-delay="300">
+            <img src="assets/img/INICIO/repositoriogh.webp" alt="Seguridad en GitHub" class="img-fluid rounded-4">
+            <div class="floating-card">
+              <div class="card-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Sección Ventajas (Eliminado row vacío innecesario) -->
+    <section id="Ventajas" class="features section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Ventajas</h2>
+        <h5 class="mb-4">¡Aquí encontrarás todas las ventajas de usar ambas aplicaciones en su integración!</h5>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="features-grid">
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="250">
+            <div class="feature-number">01</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <h4>Flujo de trabajo integrado</h4>
+              <p>Extensiones como GitHub Pull Requests and Issues permiten gestionar el repositorio desde VSCode. Además, puedes previsualizar archivos HTML o Markdown en tiempo real dentro del editor.</p>
+              <div class="feature-tags">
+                <span class="tag">Agilidad</span>
+                <span class="tag">Optimización</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="300">
+            <div class="feature-number">02</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4>Accesibilidad</h4>
+              <p>Ambas herramientas son gratuitas, de código abierto y cuentan con una gran comunidad para soporte.</p>
+              <div class="feature-tags">
+                <span class="tag">Seguro</span>
+                <span class="tag">Muy buen soporte</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="350">
+            <div class="feature-number">03</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <h4>Colaboración en tiempo real</h4>
+              <p>Gracias a la integración de Git y extensiones como Live Share en VSCode, varios desarrolladores pueden trabajar simultáneamente en el mismo proyecto, facilitando el trabajo en equipo y la revisión de código.</p>
+              <div class="feature-tags">
+                <span class="tag">Trabajo en equipo</span>
+                <span class="tag">Sincronización</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="400">
+            <div class="feature-number">04</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h4>Control de versiones</h4>
+              <p>GitHub guarda el historial de cambios, facilitando la colaboración y recuperación de versiones. VSCode ayuda a comparar cambios y resolver conflictos fácilmente.</p>
+              <div class="feature-tags">
+                <span class="tag">Cambios</span>
+                <span class="tag">Accesibilidad</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="450">
+            <div class="feature-number">05</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-gear-fill"></i>
+              </div>
+              <h4>Herramientas avanzadas</h4>
+              <p>VSCode ofrece autocompletado, linting y depuración para mejorar la calidad del código. También cuenta con extensiones para optimizar imágenes o minificar archivos.</p>
+              <div class="feature-tags">
+                <span class="tag">Depuración</span>
+                <span class="tag">Optimización</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-item" data-aos="flip-up" data-aos-delay="500">
+            <div class="feature-number">06</div>
+            <div class="feature-content">
+              <div class="feature-icon">
+                <i class="bi bi-cloud-arrow-up"></i>
+              </div>
+              <h4>Alojamiento gratuito y sencillo</h4>
+              <p>GitHub Pages es gratis y actualiza el sitio automáticamente con cada push a la rama configurada, sin necesidad de configurar servidores manualmente.</p>
+              <div class="feature-tags">
+                <span class="tag">Gratis</span>
+                <span class="tag">Sencillo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Sección Desventajas (Eliminado <a> innecesarios ya que no enlazan a nada) -->
+    <section id="Desventajas" class="services section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Desventajas</h2>
+        <h5 class="mb-4">Desventajas que tiene esta integración.</h5>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="services-grid mt-5">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>01</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Limitaciones de GitHub Pages</h5>
+                  <p class="service-description">Solo admite sitios estáticos, sin soporte nativo para lenguajes de servidor o bases de datos. Además, el tamaño del repositorio está limitado.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>02</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Curva de aprendizaje</h5>
+                  <p class="service-description">Puede ser complicado manejar Git y GitHub si no tienes experiencia. VSCode tiene muchas funcionalidades que requieren tiempo para dominar.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>03</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Dependencia de GitHub</h5>
+                  <p class="service-description">En caso de fallos técnicos, tu sitio podría quedar inaccesible. Tampoco tienes control total sobre el servidor para personalizaciones avanzadas.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>04</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Seguridad</h5>
+                  <p class="service-description">Los repositorios públicos hacen los archivos accesibles a todos, aunque hay opciones para repositorios privados con limitaciones.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>05</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Rendimiento</h5>
+                  <p class="service-description">GitHub Pages no es ideal para sitios grandes o con mucho tráfico, ya que está pensado para proyectos pequeños o medianos.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="service-card">
+                <div class="card-number">
+                  <span>06</span>
+                </div>
+                <div class="card-content">
+                  <h5 class="service-title">Limitaciones en personalización del dominio</h5>
+                  <p class="service-description">Aunque puedes usar un dominio personalizado con GitHub Pages, la configuración puede ser algo técnica y limitada comparada con servicios de hosting más completos, lo que puede complicar la gestión avanzada de DNS o certificados SSL personalizados.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Sección Call To Action -->
+    <section id="call-to-action" class="call-to-action section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="advertise-1 d-flex flex-column flex-lg-row gap-4 align-items-center position-relative">
+
+          <div class="content-left flex-grow-1" data-aos="fade-right" data-aos-delay="200">
+            <span class="badge text-uppercase mb-2">¡IMPORTANTE!</span>
+            <h2>¿GitHub es seguro?</h2>
+            <p class="my-4">La mayoría de los usuarios consideran esta opción como una de las más seguras porque, básicamente, la seguridad depende de cómo configuras y gestionas los repositorios. Con ello, GitHub emplea varias medidas de seguridad, como la encriptación de datos en tránsito y en reposo, autenticación de dos factores (2FA) y análisis de vulnerabilidades.</p>
+
+            <div class="features d-flex flex-wrap gap-3 mb-4">
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Encriptación de datos</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Autenticación de dos factores</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span>Análisis de vulnerabilidades</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-right position-relative" data-aos="fade-left" data-aos-delay="300">
+            <img src="assets/img/SEGURIDAD/seguro.webp" alt="Seguridad en GitHub" class="img-fluid rounded-4">
+            <div class="floating-card">
+              <div class="card-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Sección Preguntas Frecuentes -->
+    <section id="Preguntasfrecuentes" class="faq section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 justify-content-between">
+          <div class="col-lg-8">
+
+            <div class="faq-list">
+              <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="100">
+                <h3>¿Es necesario saber Git para usar VSCode con GitHub Pages?</h3>
+                <div class="faq-content">
+                  <p>Sí, necesitas conocimientos básicos de Git para inicializar repositorios, hacer commits y subir cambios a GitHub desde VSCode, aunque su integración visual simplifica el proceso.</p>
+                </div>
+                <i class="bi bi-plus faq-toggle"></i>
+              </div>
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                <h3>¿Puedo usar VSCode y GitHub Pages para un sitio con muchas visitas?</h3>
+                <div class="faq-content">
+                  <p>No es ideal, ya que GitHub Pages está diseñado para proyectos pequeños o medianos y tiene limitaciones de tráfico, lo que puede afectar el rendimiento.</p>
+                </div>
+                <i class="bi bi-plus faq-toggle"></i>
+              </div>
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <h3>¿Cómo evito que mi código sea público al usar GitHub Pages con VSCode?</h3>
+                <div class="faq-content">
+                  <p>Usa un repositorio privado en GitHub, pero ten en cuenta que GitHub Pages requiere que el repositorio sea público para sitios gratuitos, o configura un dominio personalizado para mayor control.</p>
+                </div>
+                <i class="bi bi-plus faq-toggle"></i>
+              </div>
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <h3>¿Puedo colaborar en un proyecto de GitHub Pages sin salir de VSCode?</h3>
+                <div class="faq-content">
+                  <p>Sí, con extensiones como Live Share y GitHub Pull Requests and Issues, puedes editar, revisar y gestionar cambios en equipo directamente desde VSCode.</p>
+                </div>
+                <i class="bi bi-plus faq-toggle"></i>
+              </div>
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <h3>¿Qué hago si mi sitio en GitHub Pages no se actualiza tras subir cambios desde VSCode?</h3>
+                <div class="faq-content">
+                  <p>Verifica que hiciste git push a la rama correcta (como main), que GitHub Pages está configurado para esa rama y carpeta raíz, y espera unos minutos, ya que la actualización puede tardar.</p>
+                </div>
+                <i class="bi bi-plus faq-toggle"></i>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="faq-card">
+              <i class="bi bi-chat-dots-fill"></i>
+              <h1>¡Preguntas Frecuentes!</h1>
+              <h5>¡Aquí encontrarás las preguntas más frecuentes que nos hacen sobre todo este proceso, trataremos de responder las preguntas de manera clara para que puedas entender y resolver las dudas que tengas!</h5>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Sección Integrantes (Restaurada y traducida donde posible) -->
+    <section id="Integrantes" class="team section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="team-header" data-aos="fade-up" data-aos-delay="200">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <h2>INTEGRANTES</h2>
+              <p>En esta sección encontrarás a las integrantes de este proyecto.</p>
+            </div>
+            <div class="col-lg-6 d-flex justify-content-lg-end">
+            </div>
+          </div>
+        </div>
+
+        <div class="team-slider swiper init-swiper" data-aos="fade-up" data-aos-delay="300">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 700,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": 1,
+              "spaceBetween": 30,
+              "navigation": {
+                "nextEl": ".team-next",
+                "prevEl": ".team-prev"
+              },
+              "breakpoints": {
+                "576": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 20
+                },
+                "992": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 30
+                },
+                "1200": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 30
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/img/NOSOTROS/rony.jpeg" class="img-fluid" alt="" loading="lazy">
+                </div>
+                <div class="member-content">
+                  <h3>Rony Alexander Aguilar Andrade</h3>
+                  <span>Integrante del grupo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/img/NOSOTROS/shirli.jpeg" class="img-fluid" alt="" loading="lazy">
+                </div>
+                <div class="member-content">
+                  <h3>Shirly Vriyil Ortiz Izaguirre</h3>
+                  <span>Integrante del grupo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/img/NOSOTROS/noe.jpeg" class="img-fluid" alt="" loading="lazy">
+                </div>
+                <div class="member-content">
+                  <h3>Noe Alejandro Barahona Bonilla</h3>
+                  <span>Integrante del grupo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/img/NOSOTROS/ester.jpeg" class="img-fluid" alt="" loading="lazy">
+                </div>
+                <div class="member-content">
+                  <h3>Lic. Esther Amalia Reyes</h3>
+                   <span>Docente del área de informatica</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">VSCode + GitHub</span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>3RGV+H58 Técnico de Nueva Suyapa</p>
+              <p>Tegucigalpa, Francisco Morazán</p>
+              <p class="mt-3"><strong>Teléfono:</strong> <span>+504 3263-7387</span></p>
+              <p><strong>Correo:</strong> <span>turnofmealt@gmail.com</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright text-center">
+      <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+        <div class="d-flex flex-column align-items-center align-items-lg-start">
+          <div>
+            © Derechos de autor <strong><span>VSCode + GitHub</span></strong>. Todos los derechos reservados.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
